@@ -1,0 +1,12 @@
+Flask==3.0.3
+Flask-Cors==4.0.1
+SQLAlchemy==2.0.32
+Werkzeug==3.0.3
+python-dotenv==1.0.1
+openai==1.40.6
+reportlab==4.2.2
+bandit==1.7.9
+semgrep==1.82.0
+pip-audit==2.7.3
+safety==3.2.5
+pytest==8.3.2

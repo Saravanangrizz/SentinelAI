@@ -1,0 +1,23 @@
+{
+  "project_name": "sample-project",
+  "security_score": 0,
+  "summary": "6 findings detected, including 3 high-risk issues requiring priority remediation.",
+  "findings": [
+    {
+      "title": "SQL Injection",
+      "severity": "high",
+      "file_path": "app.py",
+      "line": 16,
+      "owasp": "A03: Injection",
+      "recommendation": "Use parameterized queries or an ORM query builder instead of formatting SQL strings."
+    },
+    {
+      "title": "Command Injection",
+      "severity": "critical",
+      "file_path": "app.py",
+      "line": 28,
+      "owasp": "A03: Injection",
+      "recommendation": "Pass argument arrays to subprocess with shell disabled and validate allowed commands."
+    }
+  ]
+}

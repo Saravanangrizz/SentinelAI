@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    volumes:
+      - sentinelai-data:/app/backend/data
+      - sentinelai-reports:/app/backend/reports
+  frontend:
+    image: node:20-bookworm
+    working_dir: /app
+    command: sh -c "npm install && npm run dev"
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:5000
+    volumes:
+      - ./frontend:/app
+volumes:
+  sentinelai-data:
+  sentinelai-reports:
